@@ -14,6 +14,8 @@ Whether you want a second driver rolling roads next to you, a helper operating b
 - **Pyramid + Asphalt Highway + 64m Cosmic Compass Arena:** `https://raw.githubusercontent.com/Justice7965/dirt-town-agent-bridge/main/docs/screenshots/04_twin_wonders_panorama.jpg`
 - **85m Rock-Founded Black Asphalt Stunt Jump Ramp:** `https://raw.githubusercontent.com/Justice7965/dirt-town-agent-bridge/main/docs/screenshots/05_stunt_jump_ramp.jpg`
 - **Twin Black Asphalt Highways & Drainage Culvert:** `https://raw.githubusercontent.com/Justice7965/dirt-town-agent-bridge/main/docs/screenshots/06_asphalt_highways_pipe.jpg`
+- **AutoDump Live Settings (`mod_configs/autopilot.ini`) & Spawned Fleet:** `https://raw.githubusercontent.com/Justice7965/dirt-town-agent-bridge/main/docs/screenshots/07_autodump_settings_fleet.jpg`
+- **AutoDump Live Road Maintenance Map & Patrol Integration:** `https://raw.githubusercontent.com/Justice7965/dirt-town-agent-bridge/main/docs/screenshots/08_autodump_maintenance_map.jpg`
 
 ---
 

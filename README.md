@@ -21,6 +21,8 @@ Everything below was constructed live in single-player Dirt Town by an AI agent 
 | ![3D HOLLYWOOD Hillside Sign](docs/screenshots/01_hollywood_sign.jpg) | ![Twin Wonders Panorama](docs/screenshots/04_twin_wonders_panorama.jpg) |
 | **85m Rock-Founded Black Asphalt Stunt Jump Ramp** | **Twin Black Asphalt Highways & Drainage Culvert** |
 | ![85m Stunt Jump Ramp](docs/screenshots/05_stunt_jump_ramp.jpg) | ![Twin Black Asphalt Highways](docs/screenshots/06_asphalt_highways_pipe.jpg) |
+| **AutoDump Live Settings (`mod_configs/autopilot.ini`) & Spawned Fleet** | **AutoDump Live Road Maintenance Map & Patrol Integration** |
+| ![AutoDump Settings and Fleet](docs/screenshots/07_autodump_settings_fleet.jpg) | ![AutoDump Maintenance Map](docs/screenshots/08_autodump_maintenance_map.jpg) |
 
 ---
 
