@@ -1,8 +1,8 @@
 # Local Agent Bridge for Dirt Town
 
-**Connect Claude, Codex, Cursor, Gemini, or any Python script to your single-player Dirt Town world — with zero network ports.**
+**Playing Dirt Town solo and wish you had a co-op buddy on site? Let an AI be your construction partner.**
 
-Drive unoccupied machines while you play, operate excavator arms and dozer blades, spawn/move/remove vehicles, or grade and pave roads with gravel, asphalt, rock, and concrete through simple local JSON files or the bundled **MCP server**.
+Connect **Claude, Codex, Cursor, Gemini**, or any Python script to your single-player Dirt Town world — with **zero network ports**. While you excavate, haul, or explore, your AI buddy can drive unoccupied machines alongside you, operate excavator arms and dozer blades, spawn/move/remove equipment, tweak **AutoDump & Dirt Town Trainer**, or grade and pave whole road networks, stunt ramps, and giant hillside land art through simple local JSON files or the bundled **MCP server**.
 
 ![Local Agent Bridge architecture](docs/architecture.svg)
 
@@ -78,8 +78,11 @@ args = ["<Dirt Town>/mods/agent_bridge/mcp_server.py"]
 Once connected, you can simply tell your AI:
 - *"Show me where all my machines are right now."* (`dt_snapshot`)
 - *"Drive `compactor_2` forward slowly for half a second."* (`dt_drive`)
-- *"Fill the hole around my player with rock base and compacted gravel."* (`dt_pave_cells`)
+- *"Fill the hole around my player with rock base and compacted asphalt."* (`dt_pave_cells`)
+- *"Check my installed AutoDump and Dirt Town Trainer configs, and enable AutoDump auto-continue after loading."* (`dt_mod_inventory` / `dt_set_setting`)
 - *"Remove the unoccupied `dozer_4`."* (`dt_remove`)
+
+> **Works with AutoDump & Dirt Town Trainer:** Through `mod_inventory` (`dt_mod_inventory`) and `set_setting` (`dt_set_setting`), your AI can inspect installed Mod Loader mods (such as **AutoDump**, **Dirt Town Trainer**, and **Vehicle Switch**), read their live `mod_configs/*.ini` settings, and update settings on the fly without restarting the game — while respecting AutoDump routes and Trainer settings.
 
 ---
 

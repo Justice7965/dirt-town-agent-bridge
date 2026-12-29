@@ -1,6 +1,8 @@
 # Local Agent Bridge — Easy Setup Guide (Nexus Mods Description)
 
-Let **Claude, Codex, Cursor, Gemini, or your own Python scripts** read telemetry, drive unoccupied machines alongside you, operate booms/blades, spawn/remove equipment, or grade & pave roads in **single-player Dirt Town** — safely through local JSON files with **zero network ports**.
+**Playing Dirt Town solo and wish you had a co-op friend on site? Let an AI be your construction buddy.**
+
+Whether you want a second driver rolling roads next to you, a helper operating booms/blades, or an assistant paving asphalt highways, building stunt ramps, carving hillside signs, and configuring **AutoDump & Dirt Town Trainer** while you play — **Local Agent Bridge** connects **Claude, Codex, Cursor, Gemini, or your own Python scripts** to **single-player Dirt Town** safely through local JSON files with **zero network ports**.
 
 ---
 
@@ -48,6 +50,7 @@ Any language can read `state.json`, atomically write `request.tmp` → `request.
 - **Live Telemetry:** Player position, active machine, all site vehicles/attachments, headings, speeds, coupling links, and live controls.
 - **Co-op Assistant Driving & Work Tools:** Timed auto-braking leases (`50–1500 ms`), wheeled + tracked + format-2 mod vehicles, excavator/dozer/loader controls, and **ride-along mode** (hop in to watch — touching any control hands steering right back to you).
 - **Terrain Grading & Paving:** Inspect exact 32-byte voxel layers and pave smooth roads or ramps with real site materials (`gravel`, `asphalt`, `rock`, `concrete`, `dirt`, etc.).
+- **AutoDump, Dirt Town Trainer & Mod Ecosystem Access:** Inspect installed Mod Loader mods (`AutoDump`, `Dirt Town Trainer`, `Vehicle Switch`, etc.), read their manifests and `mod_configs/*.ini` files via `mod_inventory` (`dt_mod_inventory`), and live-update mod settings via `set_setting` (`dt_set_setting`) without restarting the game. Also interoperates cleanly with AutoDump routes and Dirt Town Trainer's physics/power settings.
 - **Safe by Design:** Single-player only, zero network ports, exact-build guarded (`8bc760ee0dcf`), protected site fixtures.
 
 ---
