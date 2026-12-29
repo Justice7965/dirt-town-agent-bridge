@@ -10,6 +10,20 @@ Connect **Claude, Codex, Cursor, Gemini**, or any Python script to your single-p
 
 ---
 
+## Live In-Game Showcase (Built 100% via Local Agent Bridge)
+
+Everything below was constructed live in single-player Dirt Town by an AI agent calling `pave_cells`, `ground`, `inspect_cells`, and `spawn` through this bridge:
+
+| 3-Tier Flowing Waterfall & Turquoise Lagoon | 8-Tier Quartz, Sapphire & Copper Stepped Pyramid |
+| :---: | :---: |
+| ![3-Tier Flowing Waterfall and Turquoise Lagoon](docs/screenshots/02_flowing_waterfall.jpg) | ![8-Tier Stepped Pyramid](docs/screenshots/03_stepped_pyramid.jpg) |
+| **3D Concrete "HOLLYWOOD" Sign & Black Asphalt Road** | **Pyramid + Asphalt Highway + 64m Cosmic Compass Arena** |
+| ![3D HOLLYWOOD Hillside Sign](docs/screenshots/01_hollywood_sign.jpg) | ![Twin Wonders Panorama](docs/screenshots/04_twin_wonders_panorama.jpg) |
+| **85m Rock-Founded Black Asphalt Stunt Jump Ramp** | **Twin Black Asphalt Highways & Drainage Culvert** |
+| ![85m Stunt Jump Ramp](docs/screenshots/05_stunt_jump_ramp.jpg) | ![Twin Black Asphalt Highways](docs/screenshots/06_asphalt_highways_pipe.jpg) |
+
+---
+
 ## 3-Step Quick Start
 
 ### Step 1 — Install Dirt Town Mod Loader

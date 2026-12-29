@@ -6,6 +6,17 @@ Whether you want a second driver rolling roads next to you, a helper operating b
 
 ---
 
+## Live In-Game Showcase (Built via Local Agent Bridge)
+
+- **3-Tier Flowing Waterfall & Turquoise Lagoon:** `https://raw.githubusercontent.com/Justice7965/dirt-town-agent-bridge/main/docs/screenshots/02_flowing_waterfall.jpg`
+- **8-Tier Quartz, Sapphire & Copper Stepped Pyramid:** `https://raw.githubusercontent.com/Justice7965/dirt-town-agent-bridge/main/docs/screenshots/03_stepped_pyramid.jpg`
+- **3D Concrete "HOLLYWOOD" Hillside Sign & Black Asphalt Road:** `https://raw.githubusercontent.com/Justice7965/dirt-town-agent-bridge/main/docs/screenshots/01_hollywood_sign.jpg`
+- **Pyramid + Asphalt Highway + 64m Cosmic Compass Arena:** `https://raw.githubusercontent.com/Justice7965/dirt-town-agent-bridge/main/docs/screenshots/04_twin_wonders_panorama.jpg`
+- **85m Rock-Founded Black Asphalt Stunt Jump Ramp:** `https://raw.githubusercontent.com/Justice7965/dirt-town-agent-bridge/main/docs/screenshots/05_stunt_jump_ramp.jpg`
+- **Twin Black Asphalt Highways & Drainage Culvert:** `https://raw.githubusercontent.com/Justice7965/dirt-town-agent-bridge/main/docs/screenshots/06_asphalt_highways_pipe.jpg`
+
+---
+
 ## Quick Install (3 Steps)
 
 1. **Install [Dirt Town Mod Loader 4.1+](https://github.com/veilednet/DirtTownModLoader)** first (`version.dll` next to `dirttown.exe`).
