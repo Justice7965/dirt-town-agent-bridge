@@ -1,0 +1,9 @@
+name = "Local Agent Bridge"
+version = "0.5.1"
+author = "Dirt Town Local Agent Bridge Contributors"
+description = "Local file-mailbox telemetry, bounded vehicle/work-tool controls, placement, terrain grading/paving, and Mod Loader settings bridge for scripts and AI agents. No network ports or hotkeys."
+loader = "4.1"
+enabled = true
+game = ["8bc760ee0dcf"]
+needs = ["agent_bridge.dll"]
+events = ["tick", "frame"]

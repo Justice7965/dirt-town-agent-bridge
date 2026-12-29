@@ -1,0 +1,852 @@
+{
+  "game_id": "8bc760ee0dcf",
+  "profiles": {
+    "excavator": {
+      "controls": {
+        "attach": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "range": {
+          "offset": 56,
+          "kind": "state",
+          "min": 0,
+          "max": 1,
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "boom": {
+          "offset": 8,
+          "kind": "axis",
+          "label": "Boom",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "bucket": {
+          "offset": 12,
+          "kind": "axis",
+          "label": "Bucket curl",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "stick": {
+          "offset": 28,
+          "kind": "axis",
+          "label": "Stick",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "slew": {
+          "offset": 24,
+          "kind": "axis",
+          "label": "Upper structure slew",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "thumb": {
+          "offset": 44,
+          "kind": "axis",
+          "label": "Thumb",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "rotator_tilt": {
+          "offset": 68,
+          "kind": "axis",
+          "label": "Tiltrotator tilt",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "rotator_turn": {
+          "offset": 72,
+          "kind": "axis",
+          "label": "Tiltrotator rotation",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "gripper": {
+          "offset": 76,
+          "kind": "axis",
+          "label": "Gripper",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "float": {
+          "offset": 64,
+          "width": 1,
+          "mask": 1,
+          "kind": "state",
+          "label": "Float valve",
+          "source": "native_dozer_input_trace"
+        },
+        "attachment": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "hitch": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "implement_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Quick coupler / attachment lock",
+          "source": "verified_8bc760ee0dcf_0x11c00a1"
+        },
+        "coupler_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Quick coupler / attachment lock",
+          "source": "verified_8bc760ee0dcf_0x11c00a1"
+        },
+        "implement_lock_held": {
+          "offset": 209,
+          "width": 1,
+          "mask": 1,
+          "kind": "hold",
+          "label": "Hold to detach tiltrotator",
+          "source": "verified_8bc760ee0dcf_0xdad8b0"
+        }
+      }
+    },
+    "bulldozer_d11": {
+      "source": "format2_mod_declaration",
+      "sha256": "5f342af0e5afe867675423a81435479f3264c426f1489c8e115516cc5a5c5ff3",
+      "drive": {
+        "throttle": 80,
+        "steer": 84,
+        "brake": 88
+      },
+      "controls": {
+        "range": {
+          "offset": 56,
+          "kind": "state",
+          "native_kind": "select",
+          "label": "range",
+          "binding": "",
+          "ends": [],
+          "source": "native_format2_declaration"
+        },
+        "blade_lift": {
+          "offset": 92,
+          "kind": "axis",
+          "native_kind": "axis",
+          "label": "Blade lift",
+          "binding": "Down / Up",
+          "ends": [
+            "lower",
+            "raise"
+          ],
+          "source": "native_format2_declaration"
+        },
+        "blade_tilt": {
+          "offset": 96,
+          "kind": "axis",
+          "native_kind": "axis",
+          "label": "Blade tilt",
+          "binding": "Left / Right",
+          "ends": [
+            "tilt right",
+            "tilt left"
+          ],
+          "source": "native_format2_declaration"
+        },
+        "blade_angle": {
+          "offset": 100,
+          "kind": "axis",
+          "native_kind": "axis",
+          "label": "Blade angle",
+          "binding": "E / Q",
+          "ends": [
+            "right end back",
+            "left end back"
+          ],
+          "source": "native_format2_declaration"
+        },
+        "blade_pitch": {
+          "offset": 104,
+          "kind": "axis",
+          "native_kind": "axis",
+          "label": "Blade pitch",
+          "binding": "Z / X",
+          "ends": [
+            "pitch forward",
+            "pitch back"
+          ],
+          "source": "native_format2_declaration"
+        },
+        "horn": {
+          "offset": 108,
+          "kind": "hold",
+          "native_kind": "hold",
+          "label": "Horn",
+          "binding": "M",
+          "ends": [],
+          "source": "native_format2_declaration"
+        },
+        "attach": {
+          "offset": 112,
+          "kind": "press",
+          "native_kind": "press",
+          "label": "Attachment",
+          "binding": "T",
+          "ends": [],
+          "source": "native_format2_declaration"
+        },
+        "float": {
+          "offset": 116,
+          "kind": "state",
+          "native_kind": "toggle",
+          "label": "Float",
+          "binding": "N",
+          "ends": [],
+          "source": "native_format2_declaration"
+        }
+      }
+    },
+    "pulverizer_d5": {
+      "source": "format2_mod_declaration",
+      "sha256": "915c63ad5b81a6e52b4cdc40c088c9a88f73efe6a32b07a78d5c7ab770ce1a0a",
+      "drive": {
+        "throttle": 80,
+        "steer": 84,
+        "brake": 104
+      },
+      "controls": {
+        "gear": {
+          "offset": 56,
+          "kind": "state",
+          "native_kind": "select",
+          "label": "gear",
+          "binding": "",
+          "ends": [],
+          "source": "native_format2_declaration"
+        },
+        "blade_lift": {
+          "offset": 88,
+          "kind": "axis",
+          "native_kind": "axis",
+          "label": "Crusher lift",
+          "binding": [
+            "Down / Up",
+            "I / K"
+          ],
+          "ends": [
+            "lower",
+            "raise"
+          ],
+          "source": "native_format2_declaration"
+        },
+        "blade_tilt": {
+          "offset": 92,
+          "kind": "axis",
+          "native_kind": "axis",
+          "label": "Crusher tilt",
+          "binding": [
+            "Left / Right",
+            "LMB / RMB"
+          ],
+          "ends": [
+            "right down",
+            "left down"
+          ],
+          "source": "native_format2_declaration"
+        },
+        "blade_angle": {
+          "offset": 96,
+          "kind": "axis",
+          "native_kind": "axis",
+          "label": "Crusher angle",
+          "binding": "Q / E",
+          "ends": [
+            "angle right",
+            "angle left"
+          ],
+          "source": "native_format2_declaration"
+        },
+        "blade_pitch": {
+          "offset": 100,
+          "kind": "axis",
+          "native_kind": "axis",
+          "label": "Crusher pitch",
+          "binding": "Z / X",
+          "ends": [
+            "top forward",
+            "top back"
+          ],
+          "source": "native_format2_declaration"
+        },
+        "float": {
+          "offset": 108,
+          "kind": "state",
+          "native_kind": "toggle",
+          "label": "Float",
+          "binding": "N",
+          "ends": [],
+          "source": "native_format2_declaration"
+        },
+        "attach": {
+          "offset": 112,
+          "kind": "press",
+          "native_kind": "press",
+          "label": "Hitch",
+          "binding": "T",
+          "ends": [],
+          "source": "native_format2_declaration"
+        }
+      }
+    },
+    "dozer": {
+      "controls": {
+        "attach": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "range": {
+          "offset": 56,
+          "kind": "state",
+          "min": 0,
+          "max": 1,
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "blade_lift": {
+          "offset": 8,
+          "kind": "axis",
+          "label": "Blade lift",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "blade_tilt": {
+          "offset": 12,
+          "kind": "axis",
+          "label": "Blade tilt",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "blade_angle": {
+          "offset": 24,
+          "kind": "axis",
+          "label": "Blade angle",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "blade_pitch": {
+          "offset": 28,
+          "kind": "axis",
+          "label": "Blade pitch",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "float": {
+          "offset": 64,
+          "width": 1,
+          "mask": 1,
+          "kind": "state",
+          "source": "native_dozer_float_trace"
+        },
+        "attachment": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "hitch": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "implement_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Quick coupler / attachment lock",
+          "source": "verified_8bc760ee0dcf_0x11c00a1"
+        },
+        "coupler_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Quick coupler / attachment lock",
+          "source": "verified_8bc760ee0dcf_0x11c00a1"
+        }
+      }
+    },
+    "large_loader": {
+      "controls": {
+        "attach": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "range": {
+          "offset": 56,
+          "kind": "state",
+          "min": 0,
+          "max": 1,
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "lift": {
+          "offset": 8,
+          "kind": "axis",
+          "label": "Loader lift",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "curl": {
+          "offset": 12,
+          "kind": "axis",
+          "label": "Bucket curl",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "float": {
+          "offset": 64,
+          "width": 1,
+          "mask": 1,
+          "kind": "state",
+          "label": "Float valve",
+          "source": "native_dozer_input_trace"
+        },
+        "attachment": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "hitch": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "implement_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Quick coupler / attachment lock",
+          "source": "verified_8bc760ee0dcf_0x11c00a1"
+        },
+        "coupler_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Quick coupler / attachment lock",
+          "source": "verified_8bc760ee0dcf_0x11c00a1"
+        }
+      }
+    },
+    "medium_loader": {
+      "controls": {
+        "attach": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "range": {
+          "offset": 56,
+          "kind": "state",
+          "min": 0,
+          "max": 1,
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "lift": {
+          "offset": 8,
+          "kind": "axis",
+          "label": "Loader lift",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "curl": {
+          "offset": 12,
+          "kind": "axis",
+          "label": "Bucket curl",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "float": {
+          "offset": 64,
+          "width": 1,
+          "mask": 1,
+          "kind": "state",
+          "label": "Float valve",
+          "source": "native_dozer_input_trace"
+        },
+        "attachment": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "hitch": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "implement_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Quick coupler / attachment lock",
+          "source": "verified_8bc760ee0dcf_0x11c00a1"
+        },
+        "coupler_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Quick coupler / attachment lock",
+          "source": "verified_8bc760ee0dcf_0x11c00a1"
+        }
+      }
+    },
+    "hauler": {
+      "controls": {
+        "attach": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "range": {
+          "offset": 56,
+          "kind": "state",
+          "min": 0,
+          "max": 1,
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "tip": {
+          "offset": 8,
+          "kind": "axis",
+          "label": "Tipper bed",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "tailgate": {
+          "offset": 12,
+          "kind": "axis",
+          "label": "Tailgate control",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "attachment": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "hitch": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "implement_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Quick coupler / attachment lock",
+          "source": "verified_8bc760ee0dcf_0x11c00a1"
+        },
+        "coupler_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Quick coupler / attachment lock",
+          "source": "verified_8bc760ee0dcf_0x11c00a1"
+        }
+      }
+    },
+    "hooklift": {
+      "controls": {
+        "attach": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "range": {
+          "offset": 56,
+          "kind": "state",
+          "min": 0,
+          "max": 1,
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "lift": {
+          "offset": 8,
+          "kind": "axis",
+          "label": "Hook lift",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "curl": {
+          "offset": 12,
+          "kind": "axis",
+          "label": "Hook curl",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "float": {
+          "offset": 64,
+          "width": 1,
+          "mask": 1,
+          "kind": "state",
+          "label": "Float valve",
+          "source": "native_dozer_input_trace"
+        },
+        "attachment": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "hitch": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "implement_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Quick coupler / attachment lock",
+          "source": "verified_8bc760ee0dcf_0x11c00a1"
+        },
+        "coupler_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Quick coupler / attachment lock",
+          "source": "verified_8bc760ee0dcf_0x11c00a1"
+        },
+        "arm_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Hooklift arm lock",
+          "source": "verified_8bc760ee0dcf_0x11c0103"
+        }
+      }
+    },
+    "tractor": {
+      "controls": {
+        "attach": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "range": {
+          "offset": 56,
+          "kind": "state",
+          "min": 0,
+          "max": 1,
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "lift": {
+          "offset": 8,
+          "kind": "axis",
+          "label": "Implement lift",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "curl": {
+          "offset": 12,
+          "kind": "axis",
+          "label": "Implement curl",
+          "source": "native_input_trace_8bc760ee0dcf"
+        },
+        "float": {
+          "offset": 64,
+          "width": 1,
+          "mask": 1,
+          "kind": "state",
+          "label": "Float valve",
+          "source": "native_dozer_input_trace"
+        },
+        "attachment": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "hitch": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "implement_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Quick coupler / attachment lock",
+          "source": "verified_8bc760ee0dcf_0x11c00a1"
+        },
+        "coupler_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Quick coupler / attachment lock",
+          "source": "verified_8bc760ee0dcf_0x11c00a1"
+        }
+      }
+    },
+    "truck": {
+      "controls": {
+        "lift": {
+          "offset": 8,
+          "kind": "axis"
+        },
+        "curl": {
+          "offset": 12,
+          "kind": "axis"
+        },
+        "winch": {
+          "offset": 40,
+          "kind": "axis"
+        },
+        "attach": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "range": {
+          "offset": 56,
+          "kind": "state"
+        },
+        "attachment": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "hitch": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "implement_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Quick coupler / attachment lock",
+          "source": "verified_8bc760ee0dcf_0x11c00a1"
+        },
+        "coupler_lock": {
+          "offset": 208,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Quick coupler / attachment lock",
+          "source": "verified_8bc760ee0dcf_0x11c00a1"
+        }
+      }
+    },
+    "compactor": {
+      "controls": {
+        "attachment": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "range": {
+          "offset": 56,
+          "kind": "state"
+        },
+        "hitch": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "attach": {
+          "offset": 65,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Trailer hitch",
+          "source": "verified_8bc760ee0dcf_0x11c01a0"
+        },
+        "float": {
+          "offset": 64,
+          "width": 1,
+          "mask": 1,
+          "kind": "state",
+          "label": "Compactor vibration / float",
+          "source": "verified_8bc760ee0dcf_0x1d2dbf8"
+        },
+        "vibrator": {
+          "offset": 66,
+          "width": 1,
+          "mask": 1,
+          "kind": "press",
+          "label": "Compactor vibrator toggle",
+          "source": "verified_8bc760ee0dcf_0x42"
+        }
+      }
+    }
+  }
+}

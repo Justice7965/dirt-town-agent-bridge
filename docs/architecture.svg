@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" role="img" aria-label="Local Agent Bridge architecture: AI Agent or Script talks through local JSON files in mods/agent_bridge/io to Dirt Town Mod Loader">
+  <defs>
+    <style>
+      .bg { fill: #0f1318; }
+      .grid { stroke: #1c2430; stroke-width: 1; }
+      .bnd { fill: none; stroke: #3a4a5e; stroke-width: 1.5; stroke-dasharray: 6 5; rx: 8; }
+      .bnd-t { fill: #8fa3bc; font: 600 11px ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: 0.06em; }
+      .box { fill: #161d26; stroke: #4b5e76; stroke-width: 1.5; rx: 8; }
+      .box-key { fill: #182330; stroke: #e09132; stroke-width: 2.2; rx: 8; }
+      .box-safe { fill: #13221c; stroke: #38a875; stroke-width: 1.6; rx: 8; }
+      .title { fill: #eef3f8; font: 600 15px -apple-system, "Segoe UI", sans-serif; }
+      .sub { fill: #9bb0c7; font: 400 12px -apple-system, "Segoe UI", sans-serif; }
+      .mono { fill: #d5e2f0; font: 500 12px ui-monospace, SFMono-Regular, Consolas, monospace; }
+      .accent { fill: #f3a847; font: 600 12px ui-monospace, SFMono-Regular, Consolas, monospace; }
+      .ok { fill: #52d197; font: 600 11px ui-monospace, SFMono-Regular, Consolas, monospace; }
+      .edge { fill: none; stroke: #6a829e; stroke-width: 1.8; }
+      .edge-hot { fill: none; stroke: #e09132; stroke-width: 2.4; }
+      .edge-ok { fill: none; stroke: #38a875; stroke-width: 1.8; stroke-dasharray: 5 4; }
+      .lbl { fill: #c6d6e8; font: 500 11.5px ui-monospace, SFMono-Regular, Consolas, monospace; }
+      .pill { fill: #1d2734; stroke: #384a60; stroke-width: 1; rx: 10; }
+      .co-c { fill: #e09132; }
+      .co-t { fill: #0f1318; font: 700 11px ui-monospace, Consolas, monospace; text-anchor: middle; }
+    </style>
+    <marker id="arr-hot" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1 1.5 L8.5 5 L1 8.5 Z" fill="#e09132"/>
+    </marker>
+    <marker id="arr-std" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1 1.5 L8.5 5 L1 8.5 Z" fill="#6a829e"/>
+    </marker>
+    <marker id="arr-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1 1.5 L8.5 5 L1 8.5 Z" fill="#38a875"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="920" height="380" rx="10"/>
+  <g class="grid" opacity="0.55">
+    <path d="M0 40H920M0 80H920M0 120H920M0 160H920M0 200H920M0 240H920M0 280H920M0 320H920M0 360H920"/>
+    <path d="M40 0V380M80 0V380M120 0V380M160 0V380M200 0V380M240 0V380M280 0V380M320 0V380M360 0V380M400 0V380M440 0V380M480 0V380M520 0V380M560 0V380M600 0V380M640 0V380M680 0V380M720 0V380M760 0V380M800 0V380M840 0V380M880 0V380"/>
+  </g>
+
+  <text x="28" y="34" class="title" font-size="16">Local Agent Bridge — Zero-Network Local File Mailbox</text>
+  <text x="28" y="54" class="sub">No ports opened. Every command passes through three local JSON files inside mods/agent_bridge/io/.</text>
+
+  <!-- Zone 1: External Client -->
+  <rect class="bnd" x="24" y="76" width="248" height="236"/>
+  <text x="38" y="96" class="bnd-t">YOUR AI AGENT OR SCRIPT</text>
+
+  <rect class="box" x="42" y="112" width="212" height="54"/>
+  <text x="58" y="135" class="title">MCP Client (Recommended)</text>
+  <text x="58" y="154" class="mono">mcp_server.py · 19 tools</text>
+
+  <rect class="box" x="42" y="178" width="212" height="54"/>
+  <text x="58" y="201" class="title">Python CLI / Script</text>
+  <text x="58" y="220" class="mono">client.py snapshot / drive</text>
+
+  <rect class="box" x="42" y="244" width="212" height="54"/>
+  <text x="58" y="267" class="title">Any Language</text>
+  <text x="58" y="286" class="mono">Node / Rust / C# / Go JSON</text>
+
+  <!-- Zone 2: Local Mailbox -->
+  <rect class="bnd" x="348" y="76" width="224" height="236"/>
+  <text x="362" y="96" class="bnd-t">LOCAL MAILBOX (DISK)</text>
+
+  <rect class="box-key" x="366" y="116" width="188" height="56"/>
+  <text x="382" y="140" class="accent">request.json</text>
+  <text x="382" y="159" class="sub">atomic write · expires ≤ 10s</text>
+
+  <rect class="box" x="366" y="184" width="188" height="50"/>
+  <text x="382" y="206" class="mono">response.json</text>
+  <text x="382" y="224" class="sub">matching id + ok / error</text>
+
+  <rect class="box-safe" x="366" y="246" width="188" height="52"/>
+  <text x="382" y="269" class="ok">state.json</text>
+  <text x="382" y="287" class="sub">live telemetry every 250 ms</text>
+
+  <!-- Zone 3: Dirt Town Process -->
+  <rect class="bnd" x="648" y="76" width="248" height="236"/>
+  <text x="662" y="96" class="bnd-t">DIRT TOWN (SINGLE-PLAYER)</text>
+
+  <rect class="box-key" x="666" y="116" width="212" height="72"/>
+  <text x="682" y="140" class="title">agent_bridge.dll</text>
+  <text x="682" y="158" class="mono">Mod Loader 4.1+ · build</text>
+  <text x="682" y="175" class="accent">8bc760ee0dcf verified</text>
+
+  <rect class="box-safe" x="666" y="202" width="212" height="96"/>
+  <text x="682" y="224" class="ok">BUILT-IN SAFETY GUARDS</text>
+  <text x="682" y="243" class="sub">• Single-player only</text>
+  <text x="682" y="260" class="sub">• Auto-brake lease (50–1500 ms)</text>
+  <text x="682" y="277" class="sub">• Yields on player input</text>
+  <text x="682" y="294" class="sub">• Site fixtures protected</text>
+
+  <!-- Arrows -->
+  <path class="edge-hot" d="M272 144 H362" marker-end="url(#arr-hot)"/>
+  <text x="279" y="136" class="lbl">atomic write</text>
+
+  <path class="edge-hot" d="M554 144 H662" marker-end="url(#arr-hot)"/>
+  <text x="569" y="136" class="lbl">polls 50 ms</text>
+
+  <path class="edge" d="M666 209 H558" marker-end="url(#arr-std)"/>
+  <text x="572" y="201" class="lbl">writes reply</text>
+
+  <path class="edge" d="M366 209 H276" marker-end="url(#arr-std)"/>
+  <text x="285" y="201" class="lbl">reads reply</text>
+
+  <path class="edge-ok" d="M666 272 H558" marker-end="url(#arr-ok)"/>
+  <text x="565" y="264" class="lbl">publishes 250ms</text>
+
+  <path class="edge-ok" d="M366 272 H276" marker-end="url(#arr-ok)"/>
+  <text x="284" y="264" class="lbl">reads session</text>
+
+  <!-- Step callout badges -->
+  <circle class="co-c" cx="318" cy="144" r="9"/><text class="co-t" x="318" y="148">1</text>
+  <circle class="co-c" cx="610" cy="144" r="9"/><text class="co-t" x="610" y="148">2</text>
+  <circle class="co-c" cx="610" cy="209" r="9"/><text class="co-t" x="610" y="213">3</text>
+
+  <!-- Bottom quick legend -->
+  <rect class="pill" x="24" y="330" width="872" height="32"/>
+  <text x="42" y="350" class="mono">Folder layout:  &lt;Dirt Town&gt;/mods/agent_bridge/  →  agent_bridge.dll  ·  mod.toml  ·  mcp_server.py  ·  client.py  ·  io/</text>
+</svg>
